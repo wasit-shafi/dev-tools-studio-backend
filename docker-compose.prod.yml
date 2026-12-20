@@ -8,4 +8,4 @@ services:
     ports:
       - 3000:3000
     env_file:
-      - './src/config/environment/prod.env'
+      - './src/config/environment/.env.production'

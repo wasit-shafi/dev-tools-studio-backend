@@ -29,7 +29,7 @@ services:
     ports:
       - 3000:3000
     env_file:
-      - './src/config/environment/dev.env'
+      - './src/config/environment/.env.development'
     environment:
       MONGO_SERVICE_NAME: 'mongodb://mongo:27017'
       REDIS_SERVICE_NAME: 'redis'
